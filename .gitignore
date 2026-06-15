@@ -1,0 +1,16 @@
+# Временные файлы
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Дубликаты фото hero
+hero_a.jpg
+hero_b.jpg
+
+# Тяжёлые оригиналы AI фото (не нужны на хостинге)
+ai_photo_1.png
+ai_photo_2.png
+
+# Старые ассеты
+about.jpg

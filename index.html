@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>EDGAR — AI Creator · Видеомонтажёр · Контент-продюсер</title>
+  <meta name="description" content="Эдгар — ИИ-креатор, видеомонтажёр и контент-продюсер. Cinematic AI, аватары, хореография, озвучка. 2+ года, сотни клиентов."/>
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website"/>
+  <meta property="og:title"       content="EDGAR — AI Creator"/>
+  <meta property="og:description" content="Контент, который нельзя забыть. Cinematic AI · Видеомонтаж · Продюсирование."/>
+  <meta property="og:image"       content="hero.jpg"/>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230c0b09'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='serif' font-size='20' fill='%23c9a96e'%3EE%3C/text%3E%3C/svg%3E"/>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600;1,700&family=Space+Grotesk:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- NOISE OVERLAY -->
+<div class="noise" aria-hidden="true"></div>
+
+<!-- CURSOR -->
+<div class="cur-dot" id="curDot"></div>
+<div class="cur-ring" id="curRing"></div>
+
+<!-- ══ NAV ══ -->
+<header class="nav" id="nav">
+  <a href="#hero" class="logo">EDG<span>AR</span></a>
+  <nav class="nav-links" aria-label="Навигация">
+    <a href="#about">Обо мне</a>
+    <a href="#services">Услуги</a>
+    <a href="#portfolio">Работы</a>
+    <a href="#cases">Кейсы</a>
+    <a href="#contact">Контакт</a>
+  </nav>
+  <a href="https://t.me/edgarchAIk" target="_blank" rel="noopener" class="nav-btn magnetic" id="nav-cta">
+    Написать
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+  </a>
+  <button class="burger" id="burger" aria-label="Меню">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mob" id="mob">
+  <nav>
+    <a href="#about"    class="mob-a">Обо&nbsp;мне</a>
+    <a href="#services" class="mob-a">Услуги</a>
+    <a href="#portfolio" class="mob-a">Работы</a>
+    <a href="#cases"    class="mob-a">Кейсы</a>
+    <a href="https://t.me/edgarchAIk" target="_blank" class="mob-a mob-cta">→ Telegram</a>
+  </nav>
+</div>
+
+<!-- ══════════════ HERO ══════════════ -->
+<section class="hero" id="hero">
+
+  <div class="hero-bg grain-wrap">
+    <img src="hero.jpg" alt="" class="hero-bg-img" id="heroBgImg" fetchpriority="high" loading="eager"/>
+    <div class="hero-bg-grad"></div>
+  </div>
+
+  <div class="hero-title-wrap" aria-hidden="true">
+    <div class="hero-big-text" id="heroBig">EDGAR</div>
+  </div>
+
+  <div class="hero-body">
+    <div class="h-eyebrow">
+      <span class="h-dot"></span>
+      Открыт для проектов
+    </div>
+    <h1 class="h-heading">
+      <em>AI Creator.</em><br/>
+      Видеомонтажёр.<br/>
+      Контент-<span class="sc">продюсер.</span>
+    </h1>
+    <p class="h-sub">Делаю контент, который невозможно прокрутить мимо.<br/>ИИ нового уровня + авторский взгляд.</p>
+    <div class="h-actions">
+      <a href="https://t.me/edgarchAIk" target="_blank" rel="noopener" class="btn-primary magnetic" id="hero-tg">
+        Написать в Telegram
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+      </a>
+      <a href="#portfolio" class="btn-ghost" id="hero-works">Смотреть работы</a>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="hstat">
+      <strong><span class="cnt" data-n="2">0</span>+</strong>
+      <span>лет опыта</span>
+    </div>
+    <div class="hstat">
+      <strong><span class="cnt" data-n="100">0</span>+</strong>
+      <span>клиентов</span>
+    </div>
+    <div class="hstat">
+      <strong><span class="cnt" data-n="300">0</span>+</strong>
+      <span>проектов</span>
+    </div>
+  </div>
+
+  <div class="scroll-indicator" aria-hidden="true">
+    <div class="si-line"></div>
+    <span>scroll</span>
+  </div>
+
+</section>
+
+<!-- ══ TICKER ══ -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>CINEMATIC AI</span><i>✦</i>
+    <span>AI АВАТАРЫ</span><i>✦</i>
+    <span>ХОРЕОГРАФИЯ</span><i>✦</i>
+    <span>ВИДЕОМОНТАЖ</span><i>✦</i>
+    <span>ОЗВУЧКА</span><i>✦</i>
+    <span>FASHION</span><i>✦</i>
+    <span>REELS</span><i>✦</i>
+    <span>КОНТЕНТ</span><i>✦</i>
+    <span>CINEMATIC AI</span><i>✦</i>
+    <span>AI АВАТАРЫ</span><i>✦</i>
+    <span>ХОРЕОГРАФИЯ</span><i>✦</i>
+    <span>ВИДЕОМОНТАЖ</span><i>✦</i>
+    <span>ОЗВУЧКА</span><i>✦</i>
+    <span>FASHION</span><i>✦</i>
+    <span>REELS</span><i>✦</i>
+    <span>КОНТЕНТ</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ══════════════ MANIFESTO ══════════════ -->
+<section class="manifesto" id="manifesto">
+  <div class="manifesto-inner">
+    <span class="manifesto-pre rv">— Манифест</span>
+    <div class="manifesto-text" aria-label="Контент, который нельзя забыть">
+      <div class="manifesto-line" data-manifesto><span>КОНТЕНТ,</span></div>
+      <div class="manifesto-line serif" data-manifesto><span>который</span></div>
+      <div class="manifesto-line" data-manifesto><span>НЕЛЬЗЯ</span></div>
+      <div class="manifesto-line serif" data-manifesto><span>забыть.</span></div>
+    </div>
+  </div>
+  <div class="manifesto-sub">
+    <p class="rv">ИИ — это инструмент. Результат зависит от того,<br/>кто держит его в руках.</p>
+    <a href="https://t.me/edgarchAIk" target="_blank" class="btn-primary magnetic rv">Обсудить проект</a>
+  </div>
+</section>
+
+<!-- ══════════════ ABOUT ══════════════ -->
+<section class="about section" id="about">
+  <span class="sec-num">02 /</span>
+  <div class="wrap">
+    <div class="about-grid">
+
+      <div class="about-media rv">
+        <div class="about-img-frame grain-wrap">
+          <video
+            src="about_video.mp4"
+            autoplay muted loop playsinline
+            class="about-vid"
+            id="aboutVid"
+          ></video>
+          <div class="about-img-tag">
+            <span>CapCut Pro</span>
+            <span>AI Production</span>
+          </div>
+        </div>
+        <div class="about-badge">
+          <div class="ab-icon">🎬</div>
+          <div>
+            <b>2+ года</b>
+            <small>в индустрии</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-copy">
+        <div class="eyebrow rv">— Обо мне</div>
+        <h2 class="section-title rv">
+          Более 2 лет.<br/>
+          Сотни клиентов.<br/>
+          <span class="accent"><span class="sc">Один</span> результат.</span>
+        </h2>
+        <p class="body-text rv">
+          Профессионально занимаюсь видеомонтажом и продвижением в соцсетях. Прошёл путь от простого монтажа до создания полноценных ИИ-продакшнов для бизнесов, экспертов и блогеров любого масштаба.
+        </p>
+
+        <div class="pull-quote rv">
+          <p>От тебя — идея и исходники.<br/>От меня — <em>готовый результат.</em></p>
+        </div>
+
+        <div class="tools rv">
+          <span class="chip">CapCut Pro</span>
+          <span class="chip">Runway</span>
+          <span class="chip">Midjourney</span>
+          <span class="chip">ElevenLabs</span>
+          <span class="chip">Kling AI</span>
+          <span class="chip">Pika</span>
+          <span class="chip">HeyGen</span>
+          <span class="chip">Sora</span>
+        </div>
+
+        <div class="socials rv">
+          <a href="https://t.me/edgarchAIk" target="_blank" class="soc" id="about-tg">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-2.04 9.61c-.15.667-.543.832-1.1.517l-3.05-2.248-1.47 1.415c-.163.163-.3.3-.615.3l.22-3.11 5.66-5.114c.246-.22-.053-.341-.383-.12L6.85 14.49l-2.996-.937c-.652-.204-.665-.652.136-.965l11.69-4.51c.543-.196 1.018.132.882.17z"/></svg>
+            Telegram
+          </a>
+          <a href="https://instagram.com/veloxx_reels" target="_blank" class="soc" id="about-ig">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            Instagram
+          </a>
+          <a href="https://tiktok.com/@edgar_reels" target="_blank" class="soc" id="about-tt">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.77a4.85 4.85 0 0 1-1.01-.08z"/></svg>
+            TikTok
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ SERVICES ══════════════ -->
+<section class="services section" id="services">
+  <span class="sec-num">03 /</span>
+  <div class="wrap">
+    <div class="s-head">
+      <div class="eyebrow rv">— Услуги</div>
+      <h2 class="section-title rv">Что я делаю</h2>
+    </div>
+
+    <div class="svc-cards">
+
+      <article class="svc-card rv" id="svc-1">
+        <div class="svc-card-top">
+          <span class="svc-icon">🎬</span>
+          <span class="svc-num">01</span>
+        </div>
+        <h3 class="svc-card-title">Контент-продюсирование</h3>
+        <p class="svc-card-desc">Помогаю экспертам, бизнесам и медиа-проектам развивать контент как инструмент привлечения аудитории и клиентов.</p>
+        <ul class="svc-card-list">
+          <li>Анализ контента и метрик</li>
+          <li>Контент-стратегия</li>
+          <li>Поиск точек роста</li>
+          <li>Разработка новых форматов</li>
+          <li>YouTube, Shorts, Reels, Telegram</li>
+        </ul>
+        <a href="https://t.me/edgarchAIk" target="_blank" class="svc-cta">Обсудить →</a>
+      </article>
+
+      <article class="svc-card rv featured-card" id="svc-2">
+        <div class="svc-card-top">
+          <span class="svc-icon">🎥</span>
+          <span class="svc-num">02</span>
+        </div>
+        <div class="svc-badge-inline">★ Популярно</div>
+        <h3 class="svc-card-title">Видеомонтаж</h3>
+        <p class="svc-card-desc">Создаю монтаж, который удерживает внимание зрителя и усиливает восприятие контента.</p>
+        <ul class="svc-card-list">
+          <li>YouTube-выпуски</li>
+          <li>Подкасты и интервью</li>
+          <li>Shorts и Reels</li>
+          <li>Экспертный и коммерческий контент</li>
+        </ul>
+        <a href="https://t.me/edgarchAIk" target="_blank" class="svc-cta">Обсудить →</a>
+      </article>
+
+      <article class="svc-card rv" id="svc-3">
+        <div class="svc-card-top">
+          <span class="svc-icon">🤖</span>
+          <span class="svc-num">03</span>
+        </div>
+        <h3 class="svc-card-title">AI-контент</h3>
+        <p class="svc-card-desc">Использую нейросети для ускорения производства и решения задач, которые сложно реализовать классическими способами.</p>
+        <ul class="svc-card-list">
+          <li>AI-аватары</li>
+          <li>Озвучка</li>
+          <li>Генерация ИИ-вставок</li>
+          <li>AI-съёмка и визуализация</li>
+          <li>Motion-дизайн и спецэффекты</li>
+        </ul>
+        <a href="https://t.me/edgarchAIk" target="_blank" class="svc-cta">Обсудить →</a>
+      </article>
+
+      <article class="svc-card rv" id="svc-4">
+        <div class="svc-card-top">
+          <span class="svc-icon">✍️</span>
+          <span class="svc-num">04</span>
+        </div>
+        <h3 class="svc-card-title">Сценарии и упаковка</h3>
+        <p class="svc-card-desc">Пишу сценарии и структурирую контент так, чтобы каждая секунда удерживала зрителя и работала на результат.</p>
+        <ul class="svc-card-list">
+          <li>Сценарии для Shorts и Reels</li>
+          <li>Структура длинных выпусков</li>
+          <li>Хуки и удержание внимания</li>
+          <li>Контент-планы и рубрикаторы</li>
+        </ul>
+        <a href="https://t.me/edgarchAIk" target="_blank" class="svc-cta">Обсудить →</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ AI SHOWCASE ══════════════ -->
+<section class="ai-showcase" id="ai-showcase">
+  <span class="sec-num">04 /</span>
+  <div class="wrap">
+    <div class="ais-header">
+      <div>
+        <div class="eyebrow rv">— AI Фотосессия</div>
+        <h2 class="section-title rv">Образы, которых <span class="accent sc">не существует</span></h2>
+      </div>
+      <a href="https://t.me/edgarchAIk" target="_blank" class="btn-primary ais-btn magnetic rv">Хочу такое →</a>
+    </div>
+  </div>
+
+  <div class="ais-scroll" id="aisScroll">
+    <div class="ais-track">
+
+      <div class="ais-item">
+        <img src="ai1.jpeg" alt="AI Fashion Shot" class="ais-img" loading="lazy"/>
+        <div class="ais-caption"><span>Fashion AI</span><p>Авторский стиль</p></div>
+      </div>
+      <div class="ais-item">
+        <img src="ai2.png" alt="AI Cinematic Shot" class="ais-img" loading="lazy"/>
+        <div class="ais-caption"><span>Cinematic AI</span><p>Хаотичный образ</p></div>
+      </div>
+      <div class="ais-item">
+        <img src="ai3.png" alt="AI Portrait" class="ais-img" loading="lazy"/>
+        <div class="ais-caption"><span>Portrait AI</span><p>Натуральный свет</p></div>
+      </div>
+      <div class="ais-item">
+        <img src="ai4.png" alt="AI Editorial" class="ais-img" loading="lazy"/>
+        <div class="ais-caption"><span>Editorial AI</span><p>Редакционный кадр</p></div>
+      </div>
+      <div class="ais-item">
+        <img src="ai5.jpeg" alt="AI 2K Shot" class="ais-img" loading="lazy"/>
+        <div class="ais-caption"><span>2K AI</span><p>Ультра детализация</p></div>
+      </div>
+      <div class="ais-item">
+        <img src="ai6.jpeg" alt="AI 2K Fashion" class="ais-img" loading="lazy"/>
+        <div class="ais-caption"><span>2K Fashion AI</span><p>Студийное качество</p></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ ALIVE PHOTOS ══════════════ -->
+<section class="alive-photos" id="alive">
+  <div class="wrap">
+    <div class="alive-head">
+      <div>
+        <div class="eyebrow rv">— AI Оживление фото</div>
+        <h2 class="section-title rv">Фото, которое <span class="accent sc">оживает</span></h2>
+      </div>
+      <p class="body-text rv" style="max-width:320px;text-align:right">Один промпт — и герой на фото начинает двигаться.</p>
+    </div>
+  </div>
+
+  <div class="alive-scroll" id="aliveScroll">
+    <div class="alive-track">
+
+      <div class="av">
+        <video src="videos/alive1.mp4" muted loop playsinline preload="metadata"></video>
+        <div class="av-badge">AI Live</div>
+        <div class="av-play"><div class="av-play-icon">▶</div></div>
+        <div class="av-caption">
+          <small>AI Оживление</small>
+          <span>Махнувшая</span>
+        </div>
+      </div>
+
+      <div class="av">
+        <video src="videos/alive2.mp4" muted loop playsinline preload="metadata"></video>
+        <div class="av-badge">AI Live</div>
+        <div class="av-play"><div class="av-play-icon">▶</div></div>
+        <div class="av-caption">
+          <small>AI Оживление</small>
+          <span>Улыбка в камеру</span>
+        </div>
+      </div>
+
+      <div class="av">
+        <video src="videos/alive3.mp4" muted loop playsinline preload="metadata"></video>
+        <div class="av-badge">AI Live</div>
+        <div class="av-play"><div class="av-play-icon">▶</div></div>
+        <div class="av-caption">
+          <small>AI Оживление</small>
+          <span>Victory Sign</span>
+        </div>
+      </div>
+
+      <div class="av">
+        <video src="videos/alive4.mp4" muted loop playsinline preload="metadata"></video>
+        <div class="av-badge">AI Live</div>
+        <div class="av-play"><div class="av-play-icon">▶</div></div>
+        <div class="av-caption">
+          <small>AI Оживление</small>
+          <span>Приветствие</span>
+        </div>
+      </div>
+
+      <div class="av">
+        <video src="videos/alive5.mp4" muted loop playsinline preload="metadata"></video>
+        <div class="av-badge">AI Live</div>
+        <div class="av-play"><div class="av-play-icon">▶</div></div>
+        <div class="av-caption">
+          <small>AI Оживление</small>
+          <span>Махает рукой</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ PORTFOLIO ══════════════ -->
+<section class="portfolio section" id="portfolio">
+  <span class="sec-num">05 /</span>
+  <div class="wrap">
+    <div class="port-head">
+      <div>
+        <div class="eyebrow rv">— Портфолио</div>
+        <h2 class="section-title rv">Мои работы</h2>
+      </div>
+      <p class="port-note rv">Наведи — видео оживает</p>
+    </div>
+  </div>
+
+  <div class="port-track-outer" id="portOuter">
+    <div class="port-track" id="portTrack">
+
+      <div class="pc" id="pc-1">
+        <div class="pc-video-wrap">
+          <video src="videos/Lego1.mp4" muted loop playsinline preload="metadata" class="pc-video"></video>
+          <div class="pc-cover"><div class="pc-play-icon">▶</div></div>
+        </div>
+        <div class="pc-meta"><span class="pc-cat">AI Анимация</span><h3>LEGO Animation</h3></div>
+      </div>
+
+      <div class="pc" id="pc-2">
+        <div class="pc-video-wrap">
+          <video src="videos/einstein1.mp4" muted loop playsinline preload="metadata" class="pc-video"></video>
+          <div class="pc-cover"><div class="pc-play-icon">▶</div></div>
+        </div>
+        <div class="pc-meta"><span class="pc-cat">AI Cinematic</span><h3>Einstein Series</h3></div>
+      </div>
+
+      <div class="pc" id="pc-3">
+        <div class="pc-video-wrap">
+          <video src="videos/FlowAI1.mp4" muted loop playsinline preload="metadata" class="pc-video"></video>
+          <div class="pc-cover"><div class="pc-play-icon">▶</div></div>
+        </div>
+        <div class="pc-meta"><span class="pc-cat">Reels монтаж</span><h3>FlowAI Content</h3></div>
+      </div>
+
+      <div class="pc" id="pc-4">
+        <div class="pc-video-wrap">
+          <video src="videos/klip2.mp4" muted loop playsinline preload="metadata" class="pc-video"></video>
+          <div class="pc-cover"><div class="pc-play-icon">▶</div></div>
+        </div>
+        <div class="pc-meta"><span class="pc-cat">Видеоклип</span><h3>AI Music Video</h3></div>
+      </div>
+
+      <div class="pc" id="pc-5">
+        <div class="pc-video-wrap">
+          <video src="videos/psycho1.mp4" muted loop playsinline preload="metadata" class="pc-video"></video>
+          <div class="pc-cover"><div class="pc-play-icon">▶</div></div>
+        </div>
+        <div class="pc-meta"><span class="pc-cat">Cinematic Edit</span><h3>Psycho Series</h3></div>
+      </div>
+
+      <div class="pc" id="pc-6">
+        <div class="pc-video-wrap">
+          <video src="videos/USA1.mp4" muted loop playsinline preload="metadata" class="pc-video"></video>
+          <div class="pc-cover"><div class="pc-play-icon">▶</div></div>
+        </div>
+        <div class="pc-meta"><span class="pc-cat">AI Video</span><h3>USA Project</h3></div>
+      </div>
+
+      <div class="pc" id="pc-7">
+        <div class="pc-video-wrap">
+          <video src="videos/II1.mp4" muted loop playsinline preload="metadata" class="pc-video"></video>
+          <div class="pc-cover"><div class="pc-play-icon">▶</div></div>
+        </div>
+        <div class="pc-meta"><span class="pc-cat">AI Avatar</span><h3>ИИ Персонаж</h3></div>
+      </div>
+
+      <div class="pc" id="pc-8">
+        <div class="pc-video-wrap">
+          <video src="videos/Aether1.mp4" muted loop playsinline preload="metadata" class="pc-video"></video>
+          <div class="pc-cover"><div class="pc-play-icon">▶</div></div>
+        </div>
+        <div class="pc-meta"><span class="pc-cat">Cinematic</span><h3>Aether Series</h3></div>
+      </div>
+
+      <div class="pc" id="pc-9">
+        <div class="pc-video-wrap">
+          <video src="videos/skeleton1.mp4" muted loop playsinline preload="metadata" class="pc-video"></video>
+          <div class="pc-cover"><div class="pc-play-icon">▶</div></div>
+        </div>
+        <div class="pc-meta"><span class="pc-cat">AI Анимация</span><h3>Skeleton Series</h3></div>
+      </div>
+
+      <div class="pc" id="pc-10">
+        <div class="pc-video-wrap">
+          <video src="videos/psycho2.mp4" muted loop playsinline preload="metadata" class="pc-video"></video>
+          <div class="pc-cover"><div class="pc-play-icon">▶</div></div>
+        </div>
+        <div class="pc-meta"><span class="pc-cat">Cinematic Edit</span><h3>Psycho Vol.2</h3></div>
+      </div>
+
+      <div class="pc" id="pc-11">
+        <div class="pc-video-wrap">
+          <video src="videos/klip3.mp4" muted loop playsinline preload="metadata" class="pc-video"></video>
+          <div class="pc-cover"><div class="pc-play-icon">▶</div></div>
+        </div>
+        <div class="pc-meta"><span class="pc-cat">Видеоклип</span><h3>AI Clip Vol.3</h3></div>
+      </div>
+
+    </div>
+  </div>
+  <p class="drag-hint">← тяни мышкой →</p>
+</section>
+
+<!-- ══════════════ CASES ══════════════ -->
+<section class="cases section" id="cases">
+  <span class="sec-num">06 /</span>
+  <div class="wrap">
+    <div class="eyebrow centered rv">— Кейсы</div>
+    <h2 class="section-title centered rv">Результаты в цифрах</h2>
+    <p class="section-sub centered rv">Скоро здесь появятся реальные истории клиентов</p>
+
+    <div class="cases-grid">
+      <div class="case-card rv" id="case-1">
+        <div class="cc-icon">🎬</div>
+        <h3>AI Video Production</h3>
+        <div class="cc-stub-tag">Кейс скоро</div>
+        <div class="cc-nums">
+          <div><strong>?М</strong><span>просмотров</span></div>
+          <div><strong>?%</strong><span>рост охвата</span></div>
+        </div>
+      </div>
+      <div class="case-card case-feat rv" id="case-2">
+        <div class="cc-icon">🤖</div>
+        <h3>AI Avatar &amp; Reels</h3>
+        <div class="cc-stub-tag">Кейс скоро</div>
+        <div class="cc-nums">
+          <div><strong>?К</strong><span>подписчиков</span></div>
+          <div><strong>?×</strong><span>рост за месяц</span></div>
+        </div>
+      </div>
+      <div class="case-card rv" id="case-3">
+        <div class="cc-icon">📈</div>
+        <h3>Ведение соцсетей</h3>
+        <div class="cc-stub-tag">Кейс скоро</div>
+        <div class="cc-nums">
+          <div><strong>?%</strong><span>рост аудитории</span></div>
+          <div><strong>?</strong><span>видео в мес.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CONTACT ══════════════ -->
+<section class="contact section" id="contact">
+  <span class="sec-num">07 /</span>
+  <div class="wrap">
+    <div class="contact-grid">
+
+      <div class="contact-left">
+        <div class="eyebrow rv">— Контакт</div>
+        <h2 class="contact-title rv">
+          Есть проект?<br/>
+          <span class="accent sc">Обсудим.</span>
+        </h2>
+        <p class="body-text rv">Напиши — отвечу в течение пары часов.<br/>Первая консультация бесплатно.</p>
+
+        <div class="contact-links rv">
+          <a href="https://t.me/edgarchAIk" target="_blank" class="clink" id="c-tg">
+            <div class="clink-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-2.04 9.61c-.15.667-.543.832-1.1.517l-3.05-2.248-1.47 1.415c-.163.163-.3.3-.615.3l.22-3.11 5.66-5.114c.246-.22-.053-.341-.383-.12L6.85 14.49l-2.996-.937c-.652-.204-.665-.652.136-.965l11.69-4.51c.543-.196 1.018.132.882.17z"/></svg>
+            </div>
+            <div class="clink-text"><b>Telegram</b><span>@edgarchAIk</span></div>
+            <div class="clink-arr">↗</div>
+          </a>
+          <a href="https://instagram.com/veloxx_reels" target="_blank" class="clink" id="c-ig">
+            <div class="clink-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            </div>
+            <div class="clink-text"><b>Instagram</b><span>@veloxx_reels</span></div>
+            <div class="clink-arr">↗</div>
+          </a>
+          <a href="https://tiktok.com/@edgar_reels" target="_blank" class="clink" id="c-tt">
+            <div class="clink-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.77a4.85 4.85 0 0 1-1.01-.08z"/></svg>
+            </div>
+            <div class="clink-text"><b>TikTok</b><span>@edgar_reels</span></div>
+            <div class="clink-arr">↗</div>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-card rv">
+        <div class="cc-top">Написать прямо сейчас</div>
+        <p>Обсудим проект, объём и сроки</p>
+        <a href="https://t.me/edgarchAIk" target="_blank" class="btn-primary btn-full magnetic" id="contact-btn">
+          Открыть Telegram
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+        <div class="cc-note">Отвечаю в течение 2 часов · Первая консультация бесплатно</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <a href="#hero" class="logo">EDG<span>AR</span></a>
+      <div class="footer-nav">
+        <a href="#about">Обо мне</a>
+        <a href="#services">Услуги</a>
+        <a href="#portfolio">Работы</a>
+        <a href="#cases">Кейсы</a>
+      </div>
+      <div class="footer-soc">
+        <a href="https://t.me/edgarchAIk"          target="_blank" id="ft-tg">TG</a>
+        <a href="https://instagram.com/veloxx_reels" target="_blank" id="ft-ig">IG</a>
+        <a href="https://tiktok.com/@edgar_reels"   target="_blank" id="ft-tt">TT</a>
+      </div>
+    </div>
+    <div class="footer-bot">
+      <span>© 2025 Edgar. AI Creator.</span>
+      <span>@edgarchAIk</span>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING CTA -->
+<div class="fcta" id="fcta">
+  <a href="https://t.me/edgarchAIk" target="_blank" id="fcta-btn">
+    Обсудить проект
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+  </a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
